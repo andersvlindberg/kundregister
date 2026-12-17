@@ -1,4 +1,4 @@
-# Byte-compiled / optimized / DLL files
+# Valde gitignore när jag skapade github repot och valde python så denna är förgjord. 
 __pycache__/
 *.py[codz]
 *$py.class

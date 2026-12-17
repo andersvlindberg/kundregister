@@ -1,0 +1,3 @@
+class CustomerRegister:
+    pass
+    

@@ -1,0 +1,20 @@
+customer_type,customer_id,name,email,city,personal_id,org_number
+privat,C001,Anna Holm,anna@exempel.se,Malmö,19900101-0001,
+företag,C002,Nordform AB,info@nordform.se,Lund,,556000-0001
+privat,C003,Erik Lundgren,erik.lundgren@exempel.se,Stockholm,19850312-0003,
+företag,C004,Bergvik Bygg AB,info@bergvikbygg.se,Stockholm,,556100-0004
+privat,C005,Sara Nyberg,sara.nyberg@exempel.se,Göteborg,19920718-0005,
+företag,C006,Solkusten Café AB,kontakt@solkusten.se,Helsingborg,,556200-0006
+privat,C007,Oskar Bergman,oskar.bergman@exempel.se,Uppsala,19780930-0007,
+företag,C008,Nordljus Design AB,hej@nordljus.se,Göteborg,,556300-0008
+privat,C009,Lina Ström,lina.strom@exempel.se,Malmö,20010205-0009,
+företag,C010,Fjällstigen Sport AB,order@fjallstigen.se,Umeå,,556400-0010
+privat,C011,,maja.holmberg@exempel.se,Västerås,19950424-0011,
+företag,C012,Kustlinjen Transport AB,kustlinjen.se,Kalmar,,556500-0012
+
+
+Textfiler och with 
+CSV och JSON JSONNNN. Plattformen 
+Filhanterings lektion 
+
+Här kan jag läsa mer om JSON
