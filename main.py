@@ -15,6 +15,7 @@ while True:
     print("6. Läs in från fil")
     print("7. Spara till JSON")
     print("8. Läs in från JSON")
+    print("9. Filtrera på stad och typ")
     print("0. Avsluta")
     choice = input("Val: ").strip()
 
@@ -63,6 +64,12 @@ while True:
 
     elif choice == "8":
         register.load_json(JSON_PATH)
+
+    elif choice == "9":
+        city = input("Stad: ")
+        label = input("Typ (Privatkund/Företagskund): ")
+        for customer in register.filter_by_city_and_type(city, label):
+            print(customer)
 
     elif choice == "0":
         print("Hej då!")

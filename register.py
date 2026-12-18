@@ -76,3 +76,6 @@ class CustomerRegister:
                     self.add(CompanyCustomer(row["customer_id"], row["name"], row["email"], row["city"], row["org_number"]))
         except FileNotFoundError:
             print(f"Filen {path} finns inte.")
+
+    def filter_by_city_and_type(self, city, label):
+        return [c for c in self._customers if c.city == city and c.label() == label]
