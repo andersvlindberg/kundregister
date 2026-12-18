@@ -50,6 +50,17 @@ class PrivateCustomer(Customer):
     def label(self):
         return "Privatkund"
 
+    def to_dict(self):
+        return {
+            "customer_type": "privat",
+            "customer_id": self.customer_id,
+            "name": self.name,
+            "email": self.email,
+            "city": self.city,
+            "personal_id": self.personal_id,
+            "org_number": "",
+        }
+
 
 class CompanyCustomer(Customer):
     def __init__(self, customer_id, name, email, city, org_number):
@@ -59,22 +70,13 @@ class CompanyCustomer(Customer):
     def label(self):
         return "Företagskund"
 
-
-if __name__ == "__main__":
-    anna = Customer("C001", "Anna Holm", "anna@exempel.se", "Malmö")
-    print(anna)
-
-    try:
-        Customer("C011", "", "maja@exempel.se", "Västerås")
-    except ValueError as error:
-        print(error)
-
-    try:
-        Customer("C012", "Kustlinjen AB", "kustlinjen.se", "Kalmar")
-    except ValueError as error:
-        print(error)
-
-    privat = PrivateCustomer("C003", "Erik Lundgren", "erik.lundgren@exempel.se", "Stockholm", "19850312-0003")
-    foretag = CompanyCustomer("C004", "Bergvik Bygg AB", "info@bergvikbygg.se", "Stockholm", "556100-0004")
-    print(privat)
-    print(foretag)
+    def to_dict(self):
+        return {
+            "customer_type": "företag",
+            "customer_id": self.customer_id,
+            "name": self.name,
+            "email": self.email,
+            "city": self.city,
+            "personal_id": "",
+            "org_number": self.org_number,
+        }
