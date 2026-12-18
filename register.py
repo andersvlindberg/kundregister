@@ -49,11 +49,8 @@ class CustomerRegister:
                             customer = PrivateCustomer(row[1], row[2], row[3], row[4], row[5])
                         elif row[0] == "företag":
                             customer = CompanyCustomer(row[1], row[2], row[3], row[4], row[6])
-                        else:
-                            print(f"{row[1]} hoppades över: okänd kundtyp {row[0]}")
-                            continue
                         self.add(customer)
-                    except (ValueError, DuplicateCustomerError) as error:
+                    except ValueError as error:
                         print(f"{row[1]} hoppades över: {error}")
         except FileNotFoundError:
             print(f"Filen {path} finns inte.")
