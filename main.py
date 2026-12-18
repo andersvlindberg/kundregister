@@ -2,6 +2,7 @@ from customer import PrivateCustomer, CompanyCustomer, DuplicateCustomerError
 from register import CustomerRegister
 
 FILE_PATH = "Data/customers.csv"
+JSON_PATH = "Data/customers.json"
 
 register = CustomerRegister()
 
@@ -12,6 +13,8 @@ while True:
     print("4. Lista alla")
     print("5. Spara till fil")
     print("6. Läs in från fil")
+    print("7. Spara till JSON")
+    print("8. Läs in från JSON")
     print("0. Avsluta")
     choice = input("Val: ").strip()
 
@@ -54,6 +57,12 @@ while True:
 
     elif choice == "6":
         register.load(FILE_PATH)
+
+    elif choice == "7":
+        register.save_json(JSON_PATH)
+
+    elif choice == "8":
+        register.load_json(JSON_PATH)
 
     elif choice == "0":
         print("Hej då!")

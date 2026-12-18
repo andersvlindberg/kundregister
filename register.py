@@ -1,4 +1,5 @@
 import csv
+import json
 
 from customer import PrivateCustomer, CompanyCustomer, DuplicateCustomerError
 
@@ -54,5 +55,24 @@ class CustomerRegister:
                         self.add(customer)
                     except ValueError as error:
                         print(f"{row[1]} hoppades över: {error}")
+        except FileNotFoundError:
+            print(f"Filen {path} finns inte.")
+
+    def save_json(self, path):
+        try:
+            with open(path, "w", encoding="utf-8") as file:
+                json.dump([c.to_dict() for c in self._customers], file, ensure_ascii=False, indent=2)
+        except OSError as error:
+            print(f"Kunde inte spara filen: {error}")
+
+    def load_json(self, path):
+        try:
+            with open(path, encoding="utf-8") as file:
+                rows = json.load(file)
+            for row in rows:
+                if row["customer_type"] == "privat":
+                    self.add(PrivateCustomer(row["customer_id"], row["name"], row["email"], row["city"], row["personal_id"]))
+                elif row["customer_type"] == "företag":
+                    self.add(CompanyCustomer(row["customer_id"], row["name"], row["email"], row["city"], row["org_number"]))
         except FileNotFoundError:
             print(f"Filen {path} finns inte.")

@@ -1,0 +1,92 @@
+[
+  {
+    "customer_type": "privat",
+    "customer_id": "C001",
+    "name": "Anna Holm",
+    "email": "anna@exempel.se",
+    "city": "Malmö",
+    "personal_id": "19900101-0001",
+    "org_number": ""
+  },
+  {
+    "customer_type": "företag",
+    "customer_id": "C002",
+    "name": "Nordform AB",
+    "email": "info@nordform.se",
+    "city": "Lund",
+    "personal_id": "",
+    "org_number": "556000-0001"
+  },
+  {
+    "customer_type": "privat",
+    "customer_id": "C003",
+    "name": "Erik Lundgren",
+    "email": "erik.lundgren@exempel.se",
+    "city": "Stockholm",
+    "personal_id": "19850312-0003",
+    "org_number": ""
+  },
+  {
+    "customer_type": "företag",
+    "customer_id": "C004",
+    "name": "Bergvik Bygg AB",
+    "email": "info@bergvikbygg.se",
+    "city": "Stockholm",
+    "personal_id": "",
+    "org_number": "556100-0004"
+  },
+  {
+    "customer_type": "privat",
+    "customer_id": "C005",
+    "name": "Sara Nyberg",
+    "email": "sara.nyberg@exempel.se",
+    "city": "Göteborg",
+    "personal_id": "19920718-0005",
+    "org_number": ""
+  },
+  {
+    "customer_type": "företag",
+    "customer_id": "C006",
+    "name": "Solkusten Café AB",
+    "email": "kontakt@solkusten.se",
+    "city": "Helsingborg",
+    "personal_id": "",
+    "org_number": "556200-0006"
+  },
+  {
+    "customer_type": "privat",
+    "customer_id": "C007",
+    "name": "Oskar Bergman",
+    "email": "oskar.bergman@exempel.se",
+    "city": "Uppsala",
+    "personal_id": "19780930-0007",
+    "org_number": ""
+  },
+  {
+    "customer_type": "företag",
+    "customer_id": "C008",
+    "name": "Nordljus Design AB",
+    "email": "hej@nordljus.se",
+    "city": "Göteborg",
+    "personal_id": "",
+    "org_number": "556300-0008"
+  },
+  {
+    "customer_type": "privat",
+    "customer_id": "C009",
+    "name": "Lina Ström",
+    "email": "lina.strom@exempel.se",
+    "city": "Malmö",
+    "personal_id": "20010205-0009",
+    "org_number": ""
+  },
+  {
+    "customer_type": "företag",
+    "customer_id": "C010",
+    "name": "Fjällstigen Sport AB",
+    "email": "order@fjallstigen.se",
+    "city": "Umeå",
+    "personal_id": "",
+    "org_number": "556400-0010"
+  }
+]
