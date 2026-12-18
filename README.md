@@ -1,8 +1,5 @@
 Textfiler och with 
-CSV och JSON JSONNNN. Plattformen 
-Filhanterings lektion 
+Kika in JSON och CSV på Kod-Plattformen - där står det hur man går tillväga med JSON. Den ligger under Filhanteringslektionen
 
-Här kan jag läsa mer om JSON
-
-register.py t.ex egen 
+register.py t.ex egen utöver, motsvarar campaign. Motorn. 
 
