@@ -6,6 +6,7 @@ COLUMNS = ["customer_type", "customer_id", "name", "email", "city", "personal_id
 
 
 class CustomerRegister:
+    """Komposition: registret äger kunderna."""
     def __init__(self):
         self._customers = []
 
@@ -39,6 +40,7 @@ class CustomerRegister:
             print(f"Kunde inte spara filen: {error}")
 
     def load(self, path):
+        """Läser CSV. Ogiltiga rader hoppas över."""
         try:
             with open(path, encoding="utf-8", newline="") as file:
                 reader = csv.reader(file)

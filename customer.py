@@ -1,5 +1,5 @@
 class DuplicateCustomerError(Exception):
-    """Kastas när ett kund-id redan finns i registret."""
+    """Eget undantag när ett id redan finns."""
 
     def __init__(self, customer_id):
         self.customer_id = customer_id
@@ -7,6 +7,7 @@ class DuplicateCustomerError(Exception):
 
 
 class Customer:
+    """Basklass för alla kunder."""
     def __init__(self, customer_id, name, email, city):
         self.customer_id = customer_id
         self.name = name
@@ -15,6 +16,7 @@ class Customer:
 
     @property
     def name(self):
+        """Vakt: namnet får inte vara tomt."""
         return self._name
 
     @name.setter
@@ -26,6 +28,7 @@ class Customer:
 
     @property
     def email(self):
+        """Vakt: e-posten måste ha @."""
         return self._email
 
     @email.setter
@@ -43,6 +46,7 @@ class Customer:
 
 
 class PrivateCustomer(Customer):
+    """Subklass: privatkund."""
     def __init__(self, customer_id, name, email, city, personal_id):
         super().__init__(customer_id, name, email, city)
         self.personal_id = personal_id
@@ -63,6 +67,7 @@ class PrivateCustomer(Customer):
 
 
 class CompanyCustomer(Customer):
+    """Subklass: företagskund."""
     def __init__(self, customer_id, name, email, city, org_number):
         super().__init__(customer_id, name, email, city)
         self.org_number = org_number

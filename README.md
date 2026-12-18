@@ -6,3 +6,4 @@ Starta programmet:
 
     python3 main.py
 
+    git restore Data/customers.csv - restorekommando för version ifall något strular med datan
