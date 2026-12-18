@@ -1,5 +1,8 @@
-Textfiler och with 
-Kika in JSON och CSV på Kod-Plattformen - där står det hur man går tillväga med JSON. Den ligger under Filhanteringslektionen
+# Kundregister
 
-register.py t.ex egen utöver, motsvarar campaign. Motorn. 
+Individuell uppgift i OOP 1 (IHM). Ett kundregister med privat- och företagskunder som sparar och läser CSV-fil.
+
+Starta programmet:
+
+    python3 main.py
 
